@@ -9,5 +9,5 @@
   "cuesparkVersion": ">=0.1.0",
   "updateManifestUrl": "https://raw.githubusercontent.com/cuespark/plugin-discord/main/manifest.json",
   "downloadUrl": "https://github.com/cuespark/plugin-discord/releases/download/v0.1.0-alpha.4/plugin-discord.zip",
-  "sha256": "0aefb6d4df21f23712a5bfcfc1f05fccfee1a74f12eec2e55e81d18684c4721d"
+  "sha256": "651bf62ac4c4433084bcefd9f03ba9d061527ed1e94fa4f3613531a0caf8ca0e"
 }
